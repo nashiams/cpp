@@ -1,0 +1,45 @@
+name: ci
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    name: check (${{ matrix.name }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: windows msvc
+            os: windows-2022
+            cc: cl
+            cxx: cl
+          - name: linux gcc 14
+            os: ubuntu-24.04
+            cc: gcc-14
+            cxx: g++-14
+          - name: linux clang 21
+            os: ubuntu-24.04
+            cc: clang-21
+            cxx: clang++-21
+          - name: macos apple clang
+            os: macos-15
+            cc: clang
+            cxx: clang++
+    env:
+      CC: ${{ matrix.cc }}
+      CXX: ${{ matrix.cxx }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - if: runner.os == 'Windows'
+        uses: ilammy/msvc-dev-cmd@v1
+      - if: matrix.cc == 'clang-21'
+        run: |
+          curl -fsSL https://apt.llvm.org/llvm.sh | sudo bash -s 21
+          sudo apt-get install -y libclang-rt-21-dev
+      - uses: ./.github/actions/toolchain
+      - run: cmake --workflow --preset check
