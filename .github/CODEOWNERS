@@ -1,0 +1,9 @@
+.clang-tidy @nashiams
+.clang-format @nashiams
+/cmake/ @nashiams
+/CMakePresets.json @nashiams
+/vcpkg.json @nashiams
+/tools/lint.cmake @nashiams
+/.github/ @nashiams
+/LICENSE @nashiams
+*.approved.* @nashiams
