@@ -43,3 +43,46 @@ jobs:
           sudo apt-get install -y libclang-rt-21-dev
       - uses: ./.github/actions/toolchain
       - run: cmake --workflow --preset check
+  commits:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-24.04
+    env:
+      CC: gcc-14
+      CXX: g++-14
+      PR_BASE: ${{ github.event.pull_request.base.sha }}
+      PR_HEAD: ${{ github.event.pull_request.head.sha }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - name: subjects, trailers and sizes
+        run: |
+          status=0
+          for sha in $(git rev-list --reverse "$PR_BASE..$PR_HEAD"); do
+            subject=$(git log -1 --format=%s "$sha")
+            if ! printf '%s\n' "$subject" | grep -Eq '^(feat|fix|build|ci|docs|style|refactor|test|chore|perf)(\((core|lang|git|check|app|tui|cli|nvim|ci|build|docs)\))?: [a-z0-9]' \
+              || printf '%s\n' "$subject" | grep -q '[[:upper:]]' || [ "${#subject}" -gt 72 ]; then
+              echo "::error::$sha: the subject must be type(scope): text, in lower case, at most 72 characters: $subject"
+              status=1
+            fi
+            if git log -1 --format=%B "$sha" | grep -Eiq '^[[:space:]]*co-authored-by[[:space:]]*:'; then
+              echo "::error::$sha: the message has a Co-authored-by line"
+              status=1
+            fi
+            lines=$(git diff --numstat "$sha^" "$sha" | awk '{ total += $1 + $2 } END { print total + 0 }')
+            if [ "$lines" -gt 2000 ]; then
+              echo "::error::$(git rev-parse --short "$sha") changes $lines lines, limit 2000"
+              status=1
+            fi
+          done
+          exit "$status"
+      - uses: ./.github/actions/toolchain
+      - name: every commit passes the check
+        run: |
+          for sha in $(git rev-list --reverse "$PR_BASE..$PR_HEAD"); do
+            git checkout --quiet "$sha"
+            rm -rf build
+            cmake --workflow --preset check || { echo "::error::$sha does not pass the check"; exit 1; }
+          done
