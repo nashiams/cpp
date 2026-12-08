@@ -11,13 +11,33 @@
         "PICKYGIT_SANITIZE": "ON",
         "CMAKE_CXX_CLANG_TIDY": "clang-tidy;--config-file=${sourceDir}/.clang-tidy;--header-filter=.*;--exclude-header-filter=vcpkg_installed"
       }
+    },
+    {
+      "name": "release",
+      "generator": "Ninja",
+      "binaryDir": "build/release",
+      "toolchainFile": "$env{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_MSVC_RUNTIME_LIBRARY": "MultiThreaded",
+        "CMAKE_OSX_DEPLOYMENT_TARGET": "14.0"
+      }
     }
   ],
-  "buildPresets": [{ "name": "check", "configurePreset": "check" }],
+  "buildPresets": [
+    { "name": "check", "configurePreset": "check" },
+    { "name": "release", "configurePreset": "release" }
+  ],
   "testPresets": [
     {
       "name": "check",
       "configurePreset": "check",
+      "output": { "outputOnFailure": true },
+      "execution": { "noTestsAction": "error" }
+    },
+    {
+      "name": "release",
+      "configurePreset": "release",
       "output": { "outputOnFailure": true },
       "execution": { "noTestsAction": "error" }
     }
@@ -29,6 +49,14 @@
         { "type": "configure", "name": "check" },
         { "type": "build", "name": "check" },
         { "type": "test", "name": "check" }
+      ]
+    },
+    {
+      "name": "release",
+      "steps": [
+        { "type": "configure", "name": "release" },
+        { "type": "build", "name": "release" },
+        { "type": "test", "name": "release" }
       ]
     }
   ]

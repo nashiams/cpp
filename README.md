@@ -20,6 +20,12 @@ build/check/pickygit --version
 The first command configures, builds and tests. Every build also runs the lint and clang-tidy, and
 the tests run under AddressSanitizer and UndefinedBehaviorSanitizer.
 
+## Download
+
+Each release has archives for Windows x64, Linux x64 and macOS on Apple silicon. The Windows build
+needs no runtime installed, the Linux build needs glibc 2.39 or newer, and the macOS build needs
+macOS 14 or newer.
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
