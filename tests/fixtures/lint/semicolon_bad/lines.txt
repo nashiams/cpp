@@ -1,0 +1,6 @@
+src/core@semicolon@notes.txt 0
+src/x@semicolon@src/evil.hpp 0
+tests/unit/a@semicolon@tests/unit/h.hpp 0
+tests/y@semicolon@b 0
+src/a@semicolon@x/src/b 0
+x/src/b 0

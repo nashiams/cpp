@@ -1,0 +1,7 @@
+find_program(CLANG_FORMAT clang-format REQUIRED)
+foreach(tool IN ITEMS ${CLANG_FORMAT} clang-tidy)
+  execute_process(COMMAND ${tool} --version OUTPUT_VARIABLE version)
+  if(NOT version MATCHES "version 21\\.")
+    message(FATAL_ERROR "${tool} must be LLVM 21, found:\n${version}")
+  endif()
+endforeach()

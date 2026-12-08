@@ -1,9 +1,11 @@
-cmake_minimum_required(VERSION 3.25)
+cmake_minimum_required(VERSION 3.29)
+set(VCPKG_APPLOCAL_DEPS OFF)
 project(pickygit VERSION 0.0.1 LANGUAGES CXX)
 set(CMAKE_CXX_STANDARD 23)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 include(cmake/warnings.cmake)
+include(cmake/llvm.cmake)
 find_package(nlohmann_json CONFIG REQUIRED)
 find_package(doctest CONFIG REQUIRED)
 
@@ -30,3 +32,24 @@ target_link_libraries(pickygit_assert_probe PRIVATE pickygit_core)
 add_test(NAME bin COMMAND ${CMAKE_COMMAND}
   -DPICKYGIT=$<TARGET_FILE:pickygit> -DPROBE=$<TARGET_FILE:pickygit_assert_probe>
   -P ${PROJECT_SOURCE_DIR}/tests/bin/pickygit.cmake)
+
+add_custom_target(lint ALL
+  COMMAND ${CMAKE_COMMAND} -DROOT=${PROJECT_SOURCE_DIR} -DCLANG_FORMAT=${CLANG_FORMAT}
+    -P ${PROJECT_SOURCE_DIR}/tools/lint.cmake
+  VERBATIM)
+file(GLOB lint_cases RELATIVE ${PROJECT_SOURCE_DIR}/tests/fixtures/lint CONFIGURE_DEPENDS
+  tests/fixtures/lint/*)
+set(lint_copies "${PROJECT_BINARY_DIR}/lint[é")
+if(CMAKE_HOST_WIN32)
+  list(REMOVE_ITEM lint_cases semicolon_root_bad)
+else()
+  file(MAKE_DIRECTORY "${PROJECT_BINARY_DIR}/lint:1:x: error[")
+  file(CREATE_LINK "${PROJECT_BINARY_DIR}/lint:1:x: error[" "${PROJECT_BINARY_DIR}/lint-link" SYMBOLIC)
+  set(lint_copies "${PROJECT_BINARY_DIR}/lint-link")
+endif()
+foreach(lint_case IN LISTS lint_cases)
+  add_test(NAME lint.${lint_case} COMMAND ${CMAKE_COMMAND}
+    -DCASE=${PROJECT_SOURCE_DIR}/tests/fixtures/lint/${lint_case} -DCOPY=${lint_copies}/${lint_case}
+    -DCLANG_FORMAT=${CLANG_FORMAT} -DLINT=${PROJECT_SOURCE_DIR}/tools/lint.cmake
+    -P ${PROJECT_SOURCE_DIR}/tests/lint/expect.cmake)
+endforeach()

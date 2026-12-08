@@ -1,0 +1,4 @@
+src/x:0: path: a ; in a file or folder name hides it from the lint
+src/core:0: path: a ; in a file or folder name hides it from the lint
+src/y:0: path: a ; in a file or folder name hides it from the lint
+@COPY@x/b.hpp:0: path: a ; in a file or folder name hides it from the lint

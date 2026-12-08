@@ -1,0 +1,10 @@
+src/a:0: path: a ; in a file or folder name hides it from the lint
+x/src/b:0: path: a ; in a file or folder name hides it from the lint
+src/core:0: path: a ; in a file or folder name hides it from the lint
+notes.txt:0: path: a ; in a file or folder name hides it from the lint
+src/x:0: path: a ; in a file or folder name hides it from the lint
+src/evil.hpp:0: path: a ; in a file or folder name hides it from the lint
+tests/unit/a:0: path: a ; in a file or folder name hides it from the lint
+tests/unit/h.hpp:0: path: a ; in a file or folder name hides it from the lint
+tests/y:0: path: a ; in a file or folder name hides it from the lint
+b:0: path: a ; in a file or folder name hides it from the lint

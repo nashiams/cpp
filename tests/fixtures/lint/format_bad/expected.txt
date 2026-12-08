@@ -1,0 +1,10 @@
+src/a.cpp:3: format: clang-format would change this file
+src/e.h:1: format: clang-format would change this file
+src/f.cc:1: format: clang-format would change this file
+src/g.cxx:1: format: clang-format would change this file
+src/h.ipp:1: format: clang-format would change this file
+src/i.cpp.in:1: format: clang-format would change this file
+src/m.CPP:1: format: clang-format would change this file
+src/nested/n.cpp:1: format: clang-format would change this file
+tests/b.hpp:1: format: clang-format would change this file
+tests/fixtures2/a.hpp:1: format: clang-format would change this file

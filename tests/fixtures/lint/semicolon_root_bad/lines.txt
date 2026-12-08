@@ -1,0 +1,3 @@
+src/x@semicolon@@COPY@/src/core 0
+src/y@semicolon@@COPY@x/b.hpp 0
+tests/z@COPY@/a.txt 0
