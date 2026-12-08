@@ -1,0 +1,9 @@
+{
+  "name": "pickygit",
+  "version": "0.0.1",
+  "license": "MIT",
+  "dependencies": [
+    "nlohmann-json"
+  ],
+  "builtin-baseline": "5cad5d02c2d9e42995c440b56e9a99a9e164fe05"
+}

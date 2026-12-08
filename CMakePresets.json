@@ -1,0 +1,32 @@
+{
+  "version": 6,
+  "configurePresets": [
+    {
+      "name": "check",
+      "generator": "Ninja",
+      "binaryDir": "build/check",
+      "toolchainFile": "$env{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug"
+      }
+    }
+  ],
+  "buildPresets": [{ "name": "check", "configurePreset": "check" }],
+  "testPresets": [
+    {
+      "name": "check",
+      "configurePreset": "check",
+      "output": { "outputOnFailure": true }
+    }
+  ],
+  "workflowPresets": [
+    {
+      "name": "check",
+      "steps": [
+        { "type": "configure", "name": "check" },
+        { "type": "build", "name": "check" },
+        { "type": "test", "name": "check" }
+      ]
+    }
+  ]
+}

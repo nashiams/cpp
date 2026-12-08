@@ -1,0 +1,5 @@
+if(MSVC)
+  add_compile_options(/W4 /WX /permissive- /utf-8 /we4062)
+else()
+  add_compile_options(-Wall -Wextra -Wpedantic -Wconversion -Wsign-conversion -Wshadow -Werror)
+endif()
