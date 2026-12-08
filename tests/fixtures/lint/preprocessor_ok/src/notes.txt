@@ -1,0 +1,5 @@
+issue #12 is 100%: done
+write #include "../x.hpp" at the top
+digraph look-alikes: a:%:b a%:%b
+name look-alikes: x_VA_ARGS__ __VA_ARGS_x Pragma _Pragmx x_pragma __pragmx
+a carriage return is written \r

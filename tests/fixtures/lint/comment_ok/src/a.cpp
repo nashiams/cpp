@@ -1,0 +1,11 @@
+int f(char c, const char* s);
+const char* url = "http://example.com";
+const char* open = "/*";
+const char* escaped = "\"//";
+const char* backslash = "\\";
+int g = f('"', "//");
+int h = f('\\', "//");
+int i = f('/', "/*");
+int half = 1 / 2;
+int big = 1'000'000;
+int mc = f('//', 0);

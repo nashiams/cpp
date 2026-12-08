@@ -4,3 +4,5 @@ tests/unit/a@semicolon@tests/unit/h.hpp 0
 tests/y@semicolon@b 0
 src/a@semicolon@x/src/b 0
 x/src/b 0
+nvim/x@semicolon@version.cpp 0
+src/core/c.cpp@semicolon@d 0

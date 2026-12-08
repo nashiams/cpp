@@ -1,0 +1,4 @@
+src/a.cpp:1: nolint: no lint suppressions
+src/a.cpp:2: nolint: no lint suppressions
+tests/b.cpp:1: comment: no comments, names and types carry the meaning
+tests/b.cpp:1: nolint: no lint suppressions

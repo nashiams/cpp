@@ -1,0 +1,3 @@
+src/core/include/core/vcpkg_installed.hpp:0: path: vcpkg_installed in a path hides the file from clang-tidy
+src/x/vcpkg_installed/a.hpp:0: path: vcpkg_installed in a path hides the file from clang-tidy
+tests/Vcpkg_Installed.hpp:0: path: vcpkg_installed in a path hides the file from clang-tidy

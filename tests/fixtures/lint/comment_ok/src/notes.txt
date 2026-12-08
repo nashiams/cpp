@@ -1,0 +1,2 @@
+1'] // a quote after a number opens a character literal unless a digit or letter follows'
+1'= // a quote after a number opens a character literal unless a digit or letter follows'

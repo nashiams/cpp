@@ -1,0 +1,14 @@
+src/a.cpp.in:2: format: clang-format would change this file
+src/a.cpp.in:1: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/a.cpp.in:2: comment: no comments, names and types carry the meaning
+src/a.cpp.in:2: nolint: no lint suppressions
+src/a.cpp.in:3: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/b.h:2: format: clang-format would change this file
+src/b.h:1: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/b.h:2: comment: no comments, names and types carry the meaning
+src/b.h:2: nolint: no lint suppressions
+src/b.h:3: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/c.in:1: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/c.in:2: comment: no comments, names and types carry the meaning
+src/c.in:2: nolint: no lint suppressions
+src/c.in:3: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files

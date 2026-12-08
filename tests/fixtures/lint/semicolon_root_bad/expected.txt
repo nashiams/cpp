@@ -2,3 +2,7 @@ src/x:0: path: a ; in a file or folder name hides it from the lint
 src/core:0: path: a ; in a file or folder name hides it from the lint
 src/y:0: path: a ; in a file or folder name hides it from the lint
 @COPY@x/b.hpp:0: path: a ; in a file or folder name hides it from the lint
+tests/a:0: path: a ; in a file or folder name hides it from the lint
+testsx.cmake:0: path: a ; in a file or folder name hides it from the lint
+tests/b:0: path: a ; in a file or folder name hides it from the lint
+testsy.cpp:0: path: a ; in a file or folder name hides it from the lint

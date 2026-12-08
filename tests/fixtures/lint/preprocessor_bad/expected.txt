@@ -1,0 +1,101 @@
+src/a.cpp:1: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/a.cpp:2: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/a.cpp:3: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/a.cpp:4: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/a.cpp:5: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/a.cpp:6: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/a.cpp:7: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/a.cpp:8: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/a.cpp:9: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/a.cpp:12: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/b.cpp:1: format: clang-format would change this file
+src/b.cpp:1: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/b.cpp:2: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/bom.cpp:1: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/c.cpp:14: format: clang-format would change this file
+src/c.cpp:1: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/c.cpp:2: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/c.cpp:3: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/c.cpp:4: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/c.cpp:5: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/c.cpp:6: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/c.cpp:7: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/c.cpp:8: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/c.cpp:9: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/c.cpp:10: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/c.cpp:11: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/c.cpp:12: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/c.cpp:13: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/c.cpp:14: comment: no comments, names and types carry the meaning
+src/c.cpp:14: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/c.cpp:15: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/c.cpp:16: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/c.cpp:17: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/c.cpp:21: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/c.cpp:22: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/c.cpp:23: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/c.cpp:24: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/c.cpp:25: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/c.cpp:26: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/c.cpp:27: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/c.cpp:28: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/core/flags.inl:1: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/core/flags.inl:2: comment: no comments, names and types carry the meaning
+src/core/include/core/base.hpp:4: format: clang-format would change this file
+src/core/include/core/base.hpp:2: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/core/include/core/base.hpp:3: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/core/include/core/base.hpp:4: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/core/include/core/base.hpp:9: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/core/include/core/base.hpp:12: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/core/include/core/base_hpp:1: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/d.cpp:1: format: clang-format would change this file
+src/e.cpp:1: format: clang-format would change this file
+src/e.cpp:1: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/e.cpp:2: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/e.cpp:3: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/e.cpp:4: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/include.cpp:1: preprocessor: an #include stays in src/ and tests/, outside tests/fixtures/
+src/include.cpp:3: preprocessor: an #include stays in src/ and tests/, outside tests/fixtures/
+src/include.cpp:4: preprocessor: an #include stays in src/ and tests/, outside tests/fixtures/
+src/include.cpp:5: preprocessor: an #include stays in src/ and tests/, outside tests/fixtures/
+src/include.cpp:6: preprocessor: an #include stays in src/ and tests/, outside tests/fixtures/
+src/include.cpp:7: preprocessor: an #include stays in src/ and tests/, outside tests/fixtures/
+src/include.cpp:8: preprocessor: an #include stays in src/ and tests/, outside tests/fixtures/
+src/include.cpp:9: preprocessor: an #include stays in src/ and tests/, outside tests/fixtures/
+src/indent.inl:1: preprocessor: an #include stays in src/ and tests/, outside tests/fixtures/
+src/indent.inl:2: preprocessor: an #include stays in src/ and tests/, outside tests/fixtures/
+src/indent.inl:3: preprocessor: an #include stays in src/ and tests/, outside tests/fixtures/
+src/indent.inl:4: comment: no comments, names and types carry the meaning
+src/indent.inl:5: preprocessor: an #include stays in src/ and tests/, outside tests/fixtures/
+src/indent.inl:6: preprocessor: an #include stays in src/ and tests/, outside tests/fixtures/
+src/indent.inl:7: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/indent.inl:8: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+src/splice.cpp:6: format: clang-format would change this file
+src/splice.cpp:1: preprocessor: no backslash at the end of a line
+src/splice.cpp:4: preprocessor: no backslash at the end of a line
+src/splice.cpp:6: preprocessor: no backslash at the end of a line
+src/tests/check.cmake:1: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+tests/bom.cpp:1: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+tests/bom.cpp:3: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+tests/c.cpp:1: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+tests/c.cpp:2: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+tests/c.cpp:3: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+tests/c.cpp:4: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+tests/c.cpp:5: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+tests/c.cpp:6: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+tests/check.cmake.in:1: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+tests/include.cpp:1: preprocessor: an #include stays in src/ and tests/, outside tests/fixtures/
+tests/include.cpp:2: preprocessor: an #include stays in src/ and tests/, outside tests/fixtures/
+tests/include.cpp:3: preprocessor: an #include names a C++ file: no extension, or .cpp, .hpp, .h, .cc, .cxx or .ipp
+tests/include.cpp:4: preprocessor: an #include names a C++ file: no extension, or .cpp, .hpp, .h, .cc, .cxx or .ipp
+tests/include.cpp:5: preprocessor: an #include names a C++ file: no extension, or .cpp, .hpp, .h, .cc, .cxx or .ipp
+tests/include.cpp:6: preprocessor: an #include names a C++ file: no extension, or .cpp, .hpp, .h, .cc, .cxx or .ipp
+tests/include.cpp:7: preprocessor: an #include stays in src/ and tests/, outside tests/fixtures/
+tests/include.cpp:8: preprocessor: an #include names a C++ file: no extension, or .cpp, .hpp, .h, .cc, .cxx or .ipp
+tests/include.cpp:9: preprocessor: an #include names a C++ file: no extension, or .cpp, .hpp, .h, .cc, .cxx or .ipp
+tests/include.cpp:10: preprocessor: an #include names a C++ file: no extension, or .cpp, .hpp, .h, .cc, .cxx or .ipp
+tests/include.cpp:11: preprocessor: an #include names a C++ file: no extension, or .cpp, .hpp, .h, .cc, .cxx or .ipp
+tests/include.cpp:12: preprocessor: an #include names a C++ file: no extension, or .cpp, .hpp, .h, .cc, .cxx or .ipp
+tests/src/core/include/core/base.hpp:1: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+tests/unit/cmake:1: preprocessor: only #include, #pragma once and PICKYGIT_ASSERT, CMake picks platform files
+tests/unit/splice_test.cpp:3: preprocessor: no backslash at the end of a line

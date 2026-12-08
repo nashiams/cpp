@@ -1,1 +1,2 @@
 src/a.cpp:1: format: clang-format would change this file
+nvim:0: folder-budget: 151 lines, budget 150

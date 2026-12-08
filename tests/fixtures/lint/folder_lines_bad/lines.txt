@@ -1,0 +1,6 @@
+src/a.txt 400
+src/b.txt 400
+src/c.txt 201
+tests/unit/a.txt 400
+tests/unit/b.txt 400
+tests/unit/c.txt 201

@@ -1,0 +1,8 @@
+// not C++
+R"not raw" // after an R and a plain string
+R"a	b(x)" // after a tab in a raw string delimiter
+R")(" // after a parenthesis in a raw string delimiter
+R"a b(x)" // after a space in a raw string delimiter
+n=1'000 // it's a digit separator after an equals sign
+0'_a // it's a digit separator before an underscore
+x_R"(a" // )" after a name that ends in R, it's a plain string

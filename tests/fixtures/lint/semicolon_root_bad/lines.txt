@@ -1,3 +1,6 @@
 src/x@semicolon@@COPY@/src/core 0
 src/y@semicolon@@COPY@x/b.hpp 0
 tests/z@COPY@/a.txt 0
+tests/a@semicolon@@COPY@/testsx.cmake 0
+tests/b@semicolon@@COPY@/testsy.cpp 0
+nvim/a@COPY@/b.lua 0
