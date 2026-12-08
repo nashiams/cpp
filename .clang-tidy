@@ -1,0 +1,17 @@
+Checks: >
+  -*,
+  misc-no-recursion,
+  cppcoreguidelines-avoid-goto,
+  readability-function-size,
+  cppcoreguidelines-macro-usage,
+  cppcoreguidelines-init-variables,
+  cppcoreguidelines-no-malloc,
+  bugprone-infinite-loop,
+  bugprone-unused-return-value,
+  bugprone-use-after-move,
+  bugprone-dangling-handle
+WarningsAsErrors: '*'
+CheckOptions:
+  readability-function-size.LineThreshold: 60
+  cppcoreguidelines-macro-usage.AllowedRegexp: '^PICKYGIT_ASSERT$'
+  bugprone-unused-return-value.CheckedReturnTypes: '::std::expected'
