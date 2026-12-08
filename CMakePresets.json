@@ -16,7 +16,8 @@
     {
       "name": "check",
       "configurePreset": "check",
-      "output": { "outputOnFailure": true }
+      "output": { "outputOnFailure": true },
+      "execution": { "noTestsAction": "error" }
     }
   ],
   "workflowPresets": [
